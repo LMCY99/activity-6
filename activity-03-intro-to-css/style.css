@@ -1,18 +1,72 @@
 /* External CSS file — styles all <p> and list containers across the page. */
 
-p {
-  color: black;
-  background-color: pink ;
-  padding: 20px;
-  border-radius: 10px;
-  margin: 15px 0;
+body {
   font-family: Arial, sans-serif;
-  line-height: 2.1;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+  color: #172033;
+  min-height: 100vh;
 }
 
-ol, ul {
-  background-color:  lightblue;
-  padding: 20px;
-  border-radius: 5px;
-  margin: 15px 0;
+.page-shell {
+  max-width: 640px;
+  margin: 20px auto;
+  padding: 28px;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  border-radius: 18px;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.94)),
+    linear-gradient(135deg, #fef08a, #fb7185, #a78bfa);
+  box-shadow: 0 18px 44px rgba(49, 46, 129, 0.35);
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(139, 92, 246, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(236, 72, 153, 0.35);
+}
+
+.intro {
+  font-size: 1.2rem;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  border-radius: 10px;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #fde047, #fb7185);
+  padding: 4px 8px;
+  border-radius: 999px;
+  color: #3f1067;
+}
+
+#main-header {
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(124, 58, 237, 0.24);
+}
+
+p {
+  color: white;
+}
+
+h1,
+h2 {
+  color: gold;
 }

@@ -17,26 +17,36 @@
         margin: 8px 0;
         line-height: 1.5;
       }
+
+      p {
+        background-color: purple;
+        color: white;
+        padding: 12px 16px;
+      }
     </style>
   </head>
 
-  <body style="background-color: white; padding: 20px;">
+  <body style="background: linear-gradient(135deg, #06b6d4, #14b8a6 45%, #4f46e5); padding: 20px;">
 
-    <h1>My Favourite Food</h1>
-    <p>The list below is showing my favourite food :</p>
-    <ol>
-      <li>Chicken Rice</li>
-      <li>Fried Noodle</li>
-      <li>Nasi Lemak</li>
-    </ol>
+    <main class="page-shell">
+      <h1 id="main-header">My Favourite Food</h1>
+      <p class="intro">The list below shows my favourite food:</p>
+      <ol>
+        <li>Chicken Rice</li>
+        <li class="highlight">Fried Noodle</li>
+        <li>Nasi Lemak</li>
+      </ol>
 
-    <h1>My Hobby</h1>
-    <p>My hobbies help me relax, stay creative, and learn something new.</p>
-    <ul>
-      <li>Reading books</li>
-      <li>Playing Football</li>
-      <li>Watching Football Matches</li>
-    </ul>
+      <h1>My Hobby</h1>
+      <p>My hobbies help me relax, stay creative, and learn something new.</p>
+      <ul>
+        <li>Reading books</li>
+        <li class="highlight">Playing Football</li>
+        <li>Watching Football Matches</li>
+      </ul>
+
+      <button type="button">More ideas</button>
+    </main>
 
   </body>
 </html>
